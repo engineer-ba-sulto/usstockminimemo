@@ -17,7 +17,7 @@ export "package:flutter_dotenv/flutter_dotenv.dart";
 export "package:flutter_staggered_grid_view/flutter_staggered_grid_view.dart";
 
 // localizations
-export "package:flutter_gen/gen_l10n/app_localizations.dart";
+export "package:usstockminimemo/l10n/app_localizations.dart";
 
 // components
 export "package:usstockminimemo/components/adbanner.dart";
